@@ -1,0 +1,97 @@
+[
+  {
+    "path": "data/Beijing_2025_1km_Child_Exposure.tif",
+    "bytes": 58335,
+    "sha256": "cf9967a110c197239bb5b3c8ed2d4a12aed252e672869ac551e63657493fa2f5"
+  },
+  {
+    "path": "data/Beijing_2025_1km_Elderly_Exposure.tif",
+    "bytes": 58373,
+    "sha256": "692052f71f93206a63b6695181496d9838748b26a3a0ee4a6a550d063cd405da"
+  },
+  {
+    "path": "data/Beijing_Heat_Risk_2025_1km_RiskIndex.tif",
+    "bytes": 58933,
+    "sha256": "824f47833fb8b92b43cb664944d66a2114134a4941e3ffea10babbfedd8b39b1"
+  },
+  {
+    "path": "data/Beijing_MOD11A1_LST_20260720.tif",
+    "bytes": 214394,
+    "sha256": "57aaa44751ba751123ec90409d93e633834030bb5eb02400303f7f655c33cc0a"
+  },
+  {
+    "path": "data/North_Beijing.tif",
+    "bytes": 666257104,
+    "sha256": "3cf58bee234beff29f320685bc864cce852f4bf6505505ebe56f6831804f48a2"
+  },
+  {
+    "path": "data/pop_100m_beijing.tif",
+    "bytes": 19459853,
+    "sha256": "314cd7bdcf27f10dcd6e3cd7dde61609e1cec88f9451b8046d07694de6664441"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_0000.tif",
+    "bytes": 5656932,
+    "sha256": "b96578863ffd5f8f61544832cc285b42bf4a7e7a3c3e8abd14d3e6d185837fcb"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_0200.tif",
+    "bytes": 5656932,
+    "sha256": "9e9e5263faecc76b5c7e0c112f43bcfdd79f6d883e50507c204d771173a79e09"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_0400.tif",
+    "bytes": 5656932,
+    "sha256": "9b33908568f00f3194f2d6bb363bf0e0d5a62caa332d34eca305f75adb7951cc"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_0600.tif",
+    "bytes": 32190403,
+    "sha256": "2868db810cb81580cbff69a2cb6e621aa7c68473de5f3b658beebb96360e06af"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_0800.tif",
+    "bytes": 19458470,
+    "sha256": "1d91077afd4df23a82b9db81d8c19af46d1a740306c085ef2f9463c40e4c8f52"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_1000.tif",
+    "bytes": 18122059,
+    "sha256": "d6e5ca553719b8b2620c7cfe7a2ac0892d31f829c1cf77c8584ebd38d533d1f0"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_1200.tif",
+    "bytes": 17498539,
+    "sha256": "68e72b5bdd3bf38e71533f071c7bc739dd48b0ba7e67f718a702a2d76ca723e8"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_1400.tif",
+    "bytes": 17975295,
+    "sha256": "a9080f9afd971f7721b5e98b8db3733eec3f86bf97c5be40269e32c9ef51409b"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_1600.tif",
+    "bytes": 18127010,
+    "sha256": "d0f95c39ff350dc9aff8417971c7deec2c5039c5935abbf718096f1f79e3ced2"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_1800.tif",
+    "bytes": 30732463,
+    "sha256": "a69905bf5efc09a7f8e1a091d9dcd29211f85fa586afd072b22c5cb8f3b2a2a4"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_2000.tif",
+    "bytes": 5656932,
+    "sha256": "717fa68c6db6bfebb672cc576ae4c911006abc4d5674428e83dbd481385b903f"
+  },
+  {
+    "path": "data/shadow_rasters_beijing/Shadow_2200.tif",
+    "bytes": 5656932,
+    "sha256": "25968c4cc92dc1a4a3aa0093d6117be8a5fee1e31cf63fe6592d3a7f51656347"
+  },
+  {
+    "path": "data/utci_all.tif",
+    "bytes": 51606,
+    "sha256": "a5d4f25b56a146b22831c78f395abcdf9960f418212e086c913ce182d7f5d7cd"
+  }
+]

@@ -1,0 +1,944 @@
+{
+  "name": "城市规划",
+  "documents": [
+    {
+      "id": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "title": "城市规划",
+      "sha256": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "pageCount": 5
+    }
+  ],
+  "sources": [
+    {
+      "id": "s_6161dce4f078_1_0",
+      "documentId": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "page": 1,
+      "quote": "城市热韧性街区更新：知识图谱演示资料\n版本：1.0　日期：2026-11-06\n本文用于“花园城市规划”专业知识图谱的 PDF 识别、知识抽取、在线编辑和规划推荐\n演示。定性机理参考文末资料；所有面积比例、场景面积和规划优先级均为本演示设\n定，不是国家、地方或行业规范，也不代表对实际地块的工程适宜性认定。\n1. 场景与目标\n假设某城市街区存在连续硬化地表、夏季步行暴晒和建筑屋面蓄热问题。规划目标是在\n保持基本交通与建筑使用功能的前提下，增加遮阴与蒸散条件，减少部分表面的太阳辐\n射吸收，并形成可解释的土地利用调整方案。\n规划以所选区域的原始土地利用面积为基准。每项策略占用一部分源地类面积；涉及同\n一源地类的策略竞争同一面积预算。一次推演中，已分配的地表不可再次分配，新生成\n的目标地类不继续作为其他策略的源地类。\n本文使用以下分类与策略名称。分类编号用于对接本项目，不能直接当作其他土地分类\n体系的编码。\n地类编\n号 地类名称 相关策略\n1 交通用地 新增乔木、拆硬增绿、高反射铺装、透水铺装、遮阳棚/\n廊架\n2 树木覆盖 新增乔木的目标地类\n4 草地 拆硬增绿的目标地类\n6 建筑用地 绿色屋顶、高反射屋顶\n7 裸地与稀疏植\n被\n新增乔木、增加草地\n9 水体 增加水体的目标地类\n2. 降温知识与策略关系"
+    },
+    {
+      "id": "s_6161dce4f078_2_0",
+      "documentId": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "page": 2,
+      "quote": "2.1 树木、草地与城市地表\n树木和植被能够通过遮阴与蒸散影响局地热环境。树木遮阴可减少被遮盖表面接收的太\n阳辐射；蒸散把部分能量用于水分蒸发。不同树种、冠幅、生长阶段、供水和空间位置\n会影响效果。[1]\n“新增乔木”（策略 ID：add_trees）可将选中的交通用地或裸地转换为树木覆盖。在\n本演示的交通用地转换中，源地类为 1，目标地类为 2。道路通行空间、地下管线和树\n木生长条件是实际设计时需要核查的对象。\n“拆硬增绿”（策略 ID：depave_green）在本项目中表示交通用地向草地的转换，源\n地类为 1，目标地类为 4。它与道路新增乔木共享原始交通用地面积，不能把同一位置\n同时计入两项面积。\n2.2 屋顶策略\n“绿色屋顶”（策略 ID：green_roof）在建筑屋顶设置植被系统。其降温相关机理包\n括遮阴、蒸散以及对建筑热交换的影响；植被屋顶还可能具有雨水管理等共同效益。[2]\n“高反射屋顶”（策略 ID：cool_roof）通过提高屋面太阳反射能力、结合适当的热发\n射特性，减少屋面吸收的太阳能量及向建筑内部传递的热量。[3]\n两项策略的原始源地类均为建筑用地（6），规划后仍保留建筑用途。它们是不同的屋面\n改造类型，不应同时占用同一屋面位置。预览可以用不同颜色显示改造类型，但不能据\n此把建筑面积从土地利用统计中消除。\n2.3 铺装策略\n“高反射铺装”（策略 ID：cool_pavement）和“透水铺装”（策略 ID：\npermeable_pavement）在本演示中均作用于交通用地（1），保持原有土地用途。它们\n与新增乔木、拆硬增绿竞争同一交通用地源面积，但不必产生相同的地表光谱或显示颜\n色。\n方案选择需要结合使用场景。单独增加地表反射率不能直接推出任何时段、任何位置的\n人体热舒适都得到相同比例改善。本演示不规定统一降温温差，也不从本文推导建筑能\n耗节约百分比。\n3. 演示用定量规则"
+    },
+    {
+      "id": "s_6161dce4f078_3_0",
+      "documentId": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "page": 3,
+      "quote": "以下比例仅为软件演示场景的面积上限。所有比例的分母均为所选区域原始源地类的总\n面积，不是剩余面积、规划区总面积或其他策略的目标面积。以下规则在本演示场景内\n不额外附加触发条件。\n规\n则 范围\n上限比\n例 解释\nR1 交通用地（1）向树木\n覆盖（2）\n6% 新增乔木占用面积不超过原始交通用地面积\n的 6%\nR2 交通用地（1）向草地 （4） 10% 拆硬增绿占用面积不超过原始交通用地面积 的 10%\nR3\n交通用地（1）全部改\n造策略合计 40%\n所有占用交通用地的策略面积之和不超过原\n始交通用地面积的 40%\nR4 建筑用地（6）的绿色\n屋顶策略\n30% 绿色屋顶面积不超过原始建筑用地面积的\n30%\nR5\n建筑用地（6）的高反\n射屋顶策略 50%\n高反射屋顶面积不超过原始建筑用地面积的\n50%\nR6 建筑用地（6）全部屋\n顶改造合计\n70% 绿色屋顶与高反射屋顶面积之和不超过原始\n建筑用地面积的 70%\n转换具有方向性。R1 只规定交通用地到树木覆盖的转换，不意味着树木覆盖到交通用地\n也允许转换 6%。没有规定的逆向转换，不应由知识抽取或规划推荐自行补出。\n上述规则用于收紧系统已有转换约束；即使专业资料允许更高比例，也不自动放宽项目\n内部已经设置的上限。\n4. 面积核算示例\n假设选择区内原始交通用地面积为 100,000 m²，原始建筑用地面积为 80,000 m²。\n新增乔木最多占用 6,000 m² 交通用地；拆硬增绿最多占用 10,000 m² 交通用地。\n所有交通用地策略合计最多占用 40,000 m²。若新增乔木使用 6,000 m²、拆硬增\n绿使用 10,000 m²，则其他交通用地策略剩余共享额度为 24,000 m²；每项策略仍\n需满足自己的上限。\n绿色屋顶单项最多 24,000 m²，高反射屋顶单项最多 40,000 m²，两项共享额度为\n56,000 m²。"
+    },
+    {
+      "id": "s_6161dce4f078_4_0",
+      "documentId": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "page": 4,
+      "quote": "若绿色屋顶已分配 24,000 m²，则高反射屋顶最多分配 32,000 m²；不能仍按其独\n立上限分配 40,000 m²。\n这些面积仅用于检验规则运算。实际页面应使用所选区域 1 m 土地利用栅格统计得到的\n面积，不能直接套用本节假设值。\n5. 推荐与空间布局\n本演示建议优先讨论道路新增乔木、拆硬增绿和两类屋顶改造。推荐结果应给出策略、\n源地类、面积和理由，并引用支持该策略的知识关系及本文件对应页码。不得把本文没\n有提供的温差或比例作为已知结论。\n土地利用预览用于观察策略占用位置及改造类型。系统可采用约 60% 全局均匀取样与\n约 40% 固定种子随机取样分配符合条件的源像元；同一源像元只分配一次。该布局方\n法是软件情景展示规则，不等同于经道路、屋面结构、管网与景观设计联合论证的施工\n布局。\n6. 演示操作与预期结果\n1. 将本文转换为 PDF，保留表格与标题，上传到花园城市规划的“专业知识图谱”。\n2. 查看生成的实体、关系和来源原文。应能找到交通用地、建筑用地、树木覆盖、新\n增乔木、绿色屋顶、高反射屋顶等相关实体。\n3. 检查比例及分母：0.06、0.10、0.40、0.30、0.50、0.70 均应表达为原始源地类面\n积的上限；只有检查正确后才确认规则。\n4. 选择实际规划区域，观察策略面积上限是否按当前图谱收紧。两类屋顶策略应竞争\n共享额度。\n5. 请求 AI 推荐，打开“查看本次引用”，检查高亮实体、关系及证据。引用应定位\n到本文件实际识别页码，不能预设页码。\n6. 修改一条规则并保存，再次推荐。新推荐应使用新版本；之前的引用仍应能够回看\n原版本。\n7. 导出 JSON，换一个浏览器会话或重新导入后检查实体、关系、来源和版本内容。\n7. 定性参考资料\n1. 美国环境保护署（EPA）：Using Trees and Vegetation to Reduce Heat\nIslands。用于支持遮阴与蒸散的定性机制。"
+    },
+    {
+      "id": "s_6161dce4f078_5_0",
+      "documentId": "6161dce4f0780d33a1858531a5cebfaa627cb6d541a7c919b391b6f4deb6b505",
+      "page": 5,
+      "quote": "2. EPA：Using Green Roofs to Reduce Heat Islands。用于支持植被屋顶的作用机\n理及共同效益。\n3. EPA：Using Cool Roofs to Reduce Heat Islands。用于支持高反射屋顶的基本机\n理。\n文献用于解释定性关系；本文 R1–R6 的数值均为演示假设，不出自上述资料。"
+    }
+  ],
+  "nodes": [
+    {
+      "type": "land",
+      "label": "交通用地",
+      "landClass": 1,
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "id": "n_0d63107cf497809731e9",
+      "reviewed": false
+    },
+    {
+      "type": "land",
+      "label": "树木覆盖",
+      "landClass": 2,
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "id": "n_6c0aba0487eb0b9f3538",
+      "reviewed": false
+    },
+    {
+      "type": "land",
+      "label": "草地",
+      "landClass": 4,
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "id": "n_70e71f4c4284c4325f7a",
+      "reviewed": false
+    },
+    {
+      "type": "land",
+      "label": "建筑用地",
+      "landClass": 6,
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0",
+        "s_6161dce4f078_4_0"
+      ],
+      "properties": {},
+      "id": "n_d73639fab9e687c19540",
+      "reviewed": false
+    },
+    {
+      "type": "land",
+      "label": "裸地与稀疏植被",
+      "landClass": 7,
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "id": "n_5f27c4afc1803eca16ff",
+      "reviewed": false
+    },
+    {
+      "type": "land",
+      "label": "水体",
+      "landClass": 9,
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "id": "n_69f521c5cd440564ce9d",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "新增乔木",
+      "strategyId": "add_trees",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "id": "n_454e3c4d38c8a59892da",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "拆硬增绿",
+      "strategyId": "depave_green",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "id": "n_077872ea6198878cb15c",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "高反射铺装",
+      "strategyId": "cool_pavement",
+      "properties": {
+        "nature": "演示假设"
+      },
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0"
+      ],
+      "id": "n_52d941160572bca0af05",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "透水铺装",
+      "strategyId": "permeable_pavement",
+      "properties": {
+        "nature": "演示假设"
+      },
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0"
+      ],
+      "id": "n_fd1f8e76e763c6c5c217",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "遮阳棚/廊架",
+      "strategyId": "shade_structure",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "id": "n_f9d4cb4789b5ce476285",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "绿色屋顶",
+      "strategyId": "green_roof",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0",
+        "s_6161dce4f078_4_0",
+        "s_6161dce4f078_5_0"
+      ],
+      "id": "n_cc68f54fdbeaad7fd522",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "高反射屋顶",
+      "strategyId": "cool_roof",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0",
+        "s_6161dce4f078_4_0",
+        "s_6161dce4f078_5_0"
+      ],
+      "id": "n_0e9b0b4a0da7a6f9e868",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "增加草地",
+      "strategyId": "add_grass",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "id": "n_8fb87d7bb044b3315788",
+      "reviewed": false
+    },
+    {
+      "type": "strategy",
+      "label": "增加水体",
+      "strategyId": "add_water",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "id": "n_d5640085d4c3ac2b4d8b",
+      "reviewed": false
+    },
+    {
+      "type": "effect",
+      "label": "遮阴与蒸散影响局地热环境",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "id": "n_460ced12e5e5137d5887",
+      "reviewed": false
+    },
+    {
+      "type": "condition",
+      "label": "道路通行空间、地下管线和树木生长条件核查",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "id": "n_a78d37db6d0ba2f4b086",
+      "reviewed": false
+    },
+    {
+      "type": "document",
+      "label": "软件演示场景规则",
+      "properties": {
+        "nature": "演示假设",
+        "note": "比例仅为软件演示场景的面积上限，非真实规范"
+      },
+      "sourceIds": [
+        "s_6161dce4f078_3_0"
+      ],
+      "id": "n_c8aec9b40cd8b058b7ee",
+      "reviewed": false
+    },
+    {
+      "type": "document",
+      "label": "演示资料",
+      "sourceIds": [
+        "s_6161dce4f078_4_0"
+      ],
+      "properties": {
+        "nature": "演示假设，仅用于检验规则运算，实际页面应使用所选区域1m土地利用栅格统计得到的面积"
+      },
+      "id": "n_ac6c037c245bf3bbbf9e",
+      "reviewed": false
+    },
+    {
+      "type": "concept",
+      "label": "竞争共享额度",
+      "sourceIds": [
+        "s_6161dce4f078_4_0"
+      ],
+      "properties": {},
+      "id": "n_7ff5be69fbf015bceda2",
+      "reviewed": false
+    },
+    {
+      "type": "document",
+      "label": "EPA：Using Green Roofs to Reduce Heat Islands",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "properties": {
+        "purpose": "用于支持植被屋顶的作用机理及共同效益"
+      },
+      "id": "n_665779118f61b057fe20",
+      "reviewed": false
+    },
+    {
+      "type": "document",
+      "label": "EPA：Using Cool Roofs to Reduce Heat Islands",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "properties": {
+        "purpose": "用于支持高反射屋顶的基本机理"
+      },
+      "id": "n_7b66ed2c5773a8fcf2f2",
+      "reviewed": false
+    },
+    {
+      "type": "concept",
+      "label": "演示假设数值",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "properties": {
+        "nature": "本文 R1–R6 的数值均为演示假设，不出自上述资料"
+      },
+      "id": "n_e699f9a40c9e6a565a52",
+      "reviewed": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_0d63107cf497809731e9",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_6a279f760384896cc54d"
+    },
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_5f27c4afc1803eca16ff",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_eaddd11aebda5a06cc9f"
+    },
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_6c0aba0487eb0b9f3538",
+      "label": "转换为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "reviewed": false,
+      "id": "e_1b39417632cf1d791bca"
+    },
+    {
+      "source": "n_077872ea6198878cb15c",
+      "target": "n_0d63107cf497809731e9",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_2c84d58ad39316d7b737"
+    },
+    {
+      "source": "n_077872ea6198878cb15c",
+      "target": "n_70e71f4c4284c4325f7a",
+      "label": "转换为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_2_0",
+        "s_6161dce4f078_3_0"
+      ],
+      "reviewed": false,
+      "id": "e_8a7eea4b2ca302d2c92c"
+    },
+    {
+      "source": "n_52d941160572bca0af05",
+      "target": "n_0d63107cf497809731e9",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_724f9ddedcc5a6054ae0"
+    },
+    {
+      "source": "n_52d941160572bca0af05",
+      "target": "n_0d63107cf497809731e9",
+      "label": "保留为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_ac46a592130c1a98d759"
+    },
+    {
+      "source": "n_fd1f8e76e763c6c5c217",
+      "target": "n_0d63107cf497809731e9",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_114271d3ee076fd12d82"
+    },
+    {
+      "source": "n_fd1f8e76e763c6c5c217",
+      "target": "n_0d63107cf497809731e9",
+      "label": "保留为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_da3b0697dc7bac16f57d"
+    },
+    {
+      "source": "n_f9d4cb4789b5ce476285",
+      "target": "n_0d63107cf497809731e9",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_80f9771756985e52e9c8"
+    },
+    {
+      "source": "n_f9d4cb4789b5ce476285",
+      "target": "n_0d63107cf497809731e9",
+      "label": "保留为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_ed36ad824f8a1e2f6a61"
+    },
+    {
+      "source": "n_cc68f54fdbeaad7fd522",
+      "target": "n_d73639fab9e687c19540",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_4_0"
+      ],
+      "reviewed": false,
+      "id": "e_8a5faa0c97958992bdaa"
+    },
+    {
+      "source": "n_cc68f54fdbeaad7fd522",
+      "target": "n_d73639fab9e687c19540",
+      "label": "保留为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_dbcc3a99454ef99044b3"
+    },
+    {
+      "source": "n_0e9b0b4a0da7a6f9e868",
+      "target": "n_d73639fab9e687c19540",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0",
+        "s_6161dce4f078_4_0"
+      ],
+      "reviewed": false,
+      "id": "e_9239f4eead4bacfa4cc2"
+    },
+    {
+      "source": "n_0e9b0b4a0da7a6f9e868",
+      "target": "n_d73639fab9e687c19540",
+      "label": "保留为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_9a7ebc4d8411b9f1e595"
+    },
+    {
+      "source": "n_8fb87d7bb044b3315788",
+      "target": "n_5f27c4afc1803eca16ff",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_9ac724e77d44ab63b7d7"
+    },
+    {
+      "source": "n_8fb87d7bb044b3315788",
+      "target": "n_70e71f4c4284c4325f7a",
+      "label": "转换为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_2d18a8364e2e06b847fd"
+    },
+    {
+      "source": "n_d5640085d4c3ac2b4d8b",
+      "target": "n_70e71f4c4284c4325f7a",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_57d975cdc0ec091519b7"
+    },
+    {
+      "source": "n_d5640085d4c3ac2b4d8b",
+      "target": "n_5f27c4afc1803eca16ff",
+      "label": "适用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_01e4f7a23003022f712c"
+    },
+    {
+      "source": "n_d5640085d4c3ac2b4d8b",
+      "target": "n_69f521c5cd440564ce9d",
+      "label": "转换为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_1_0"
+      ],
+      "reviewed": false,
+      "id": "e_225187976b30b909842b"
+    },
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_0d63107cf497809731e9",
+      "label": "作用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_8e9b59651c1737650229"
+    },
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_a78d37db6d0ba2f4b086",
+      "label": "受限于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_cd126a29b453bd74559a"
+    },
+    {
+      "source": "n_077872ea6198878cb15c",
+      "target": "n_0d63107cf497809731e9",
+      "label": "作用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_d7ef39f0aa0d91751f42"
+    },
+    {
+      "source": "n_077872ea6198878cb15c",
+      "target": "n_454e3c4d38c8a59892da",
+      "label": "共享原始面积",
+      "conditions": "不能把同一位置同时计入两项面积",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_521c8c622be9de5f9563"
+    },
+    {
+      "source": "n_cc68f54fdbeaad7fd522",
+      "target": "n_d73639fab9e687c19540",
+      "label": "作用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_7188d7ab0f73c0961dee"
+    },
+    {
+      "source": "n_cc68f54fdbeaad7fd522",
+      "target": "n_d73639fab9e687c19540",
+      "label": "保留用途",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_ececf304c9b3d2daeb8e"
+    },
+    {
+      "source": "n_0e9b0b4a0da7a6f9e868",
+      "target": "n_d73639fab9e687c19540",
+      "label": "作用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_39023a5249d364ac81fc"
+    },
+    {
+      "source": "n_0e9b0b4a0da7a6f9e868",
+      "target": "n_d73639fab9e687c19540",
+      "label": "保留用途",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_b70de5b5d35549066cbd"
+    },
+    {
+      "source": "n_0e9b0b4a0da7a6f9e868",
+      "target": "n_cc68f54fdbeaad7fd522",
+      "label": "互斥占用",
+      "conditions": "不应同时占用同一屋面位置",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_058e45cdc1e7276d7a35"
+    },
+    {
+      "source": "n_52d941160572bca0af05",
+      "target": "n_0d63107cf497809731e9",
+      "label": "作用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_44f7fefa5fc6e2a35f76"
+    },
+    {
+      "source": "n_52d941160572bca0af05",
+      "target": "n_0d63107cf497809731e9",
+      "label": "保持原有土地用途",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_55e8f77d84e7952c4303"
+    },
+    {
+      "source": "n_fd1f8e76e763c6c5c217",
+      "target": "n_0d63107cf497809731e9",
+      "label": "作用于",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_45b1fe4d87e2ddedc26d"
+    },
+    {
+      "source": "n_fd1f8e76e763c6c5c217",
+      "target": "n_0d63107cf497809731e9",
+      "label": "保持原有土地用途",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_c7fd3c16c733b4b92902"
+    },
+    {
+      "source": "n_52d941160572bca0af05",
+      "target": "n_454e3c4d38c8a59892da",
+      "label": "竞争源面积",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_806cf334754da4bc2c85"
+    },
+    {
+      "source": "n_52d941160572bca0af05",
+      "target": "n_077872ea6198878cb15c",
+      "label": "竞争源面积",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_efaac85f6ccb6c6ac143"
+    },
+    {
+      "source": "n_fd1f8e76e763c6c5c217",
+      "target": "n_454e3c4d38c8a59892da",
+      "label": "竞争源面积",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_d04f47b2af355af8806d"
+    },
+    {
+      "source": "n_fd1f8e76e763c6c5c217",
+      "target": "n_077872ea6198878cb15c",
+      "label": "竞争源面积",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_dc2f44b50447d24e9d13"
+    },
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_460ced12e5e5137d5887",
+      "label": "产生效果",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_2_0"
+      ],
+      "reviewed": false,
+      "id": "e_e902bb19423e7ca05d40"
+    },
+    {
+      "source": "n_454e3c4d38c8a59892da",
+      "target": "n_0d63107cf497809731e9",
+      "label": "占用",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_3_0"
+      ],
+      "reviewed": false,
+      "id": "e_111ebe65c84460607416"
+    },
+    {
+      "source": "n_077872ea6198878cb15c",
+      "target": "n_0d63107cf497809731e9",
+      "label": "占用",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_3_0"
+      ],
+      "reviewed": false,
+      "id": "e_5a4459657eddac6e1afa"
+    },
+    {
+      "source": "n_cc68f54fdbeaad7fd522",
+      "target": "n_d73639fab9e687c19540",
+      "label": "改造",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_3_0"
+      ],
+      "reviewed": false,
+      "id": "e_96dea685d143072b8c22"
+    },
+    {
+      "source": "n_0e9b0b4a0da7a6f9e868",
+      "target": "n_d73639fab9e687c19540",
+      "label": "改造",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_3_0"
+      ],
+      "reviewed": false,
+      "id": "e_e7894466a5f83bffbd6b"
+    },
+    {
+      "source": "n_cc68f54fdbeaad7fd522",
+      "target": "n_0e9b0b4a0da7a6f9e868",
+      "label": "竞争共享额度",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_4_0"
+      ],
+      "reviewed": false,
+      "id": "e_e1caea5a938cedabf1ae"
+    },
+    {
+      "source": "n_ac6c037c245bf3bbbf9e",
+      "target": "n_cc68f54fdbeaad7fd522",
+      "label": "包含演示假设",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_4_0"
+      ],
+      "reviewed": false,
+      "id": "e_994a9f3d287d0e758010"
+    },
+    {
+      "source": "n_ac6c037c245bf3bbbf9e",
+      "target": "n_0e9b0b4a0da7a6f9e868",
+      "label": "包含演示假设",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_4_0"
+      ],
+      "reviewed": false,
+      "id": "e_52d9de0e56f8c298ee13"
+    },
+    {
+      "source": "n_665779118f61b057fe20",
+      "target": "n_cc68f54fdbeaad7fd522",
+      "label": "支持作用机理",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "reviewed": false,
+      "id": "e_c9465021d76335823ca5"
+    },
+    {
+      "source": "n_7b66ed2c5773a8fcf2f2",
+      "target": "n_0e9b0b4a0da7a6f9e868",
+      "label": "支持基本机理",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "reviewed": false,
+      "id": "e_8f7420da19b356959d58"
+    },
+    {
+      "source": "n_e699f9a40c9e6a565a52",
+      "target": "n_cc68f54fdbeaad7fd522",
+      "label": "数值来源为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "reviewed": false,
+      "id": "e_8dbbf92f9a3a351ad218"
+    },
+    {
+      "source": "n_e699f9a40c9e6a565a52",
+      "target": "n_0e9b0b4a0da7a6f9e868",
+      "label": "数值来源为",
+      "conditions": "",
+      "sourceIds": [
+        "s_6161dce4f078_5_0"
+      ],
+      "reviewed": false,
+      "id": "e_a9c46d86485be0ee7210"
+    }
+  ],
+  "rules": [
+    {
+      "kind": "pair",
+      "sourceClass": 1,
+      "targetClass": 2,
+      "ratio": 0.06,
+      "conditions": "",
+      "id": "r_a570fbe36f3446df9a30",
+      "edgeIds": [
+        "e_1b39417632cf1d791bca",
+        "e_111ebe65c84460607416"
+      ],
+      "reviewed": false
+    },
+    {
+      "kind": "pair",
+      "sourceClass": 1,
+      "targetClass": 4,
+      "ratio": 0.1,
+      "conditions": "",
+      "id": "r_89f89c981dee4642893c",
+      "edgeIds": [
+        "e_8a7eea4b2ca302d2c92c",
+        "e_5a4459657eddac6e1afa"
+      ],
+      "reviewed": false
+    },
+    {
+      "kind": "source",
+      "sourceClass": 1,
+      "ratio": 0.4,
+      "conditions": "",
+      "id": "r_8e1045fb8bf844efb263",
+      "edgeIds": [
+        "e_111ebe65c84460607416",
+        "e_5a4459657eddac6e1afa"
+      ],
+      "reviewed": false
+    },
+    {
+      "kind": "strategy",
+      "sourceClass": 6,
+      "strategyId": "green_roof",
+      "ratio": 0.3,
+      "conditions": "",
+      "id": "r_929e6502ca6f4f87b5b4",
+      "edgeIds": [
+        "e_96dea685d143072b8c22"
+      ],
+      "reviewed": false
+    },
+    {
+      "kind": "strategy",
+      "sourceClass": 6,
+      "strategyId": "cool_roof",
+      "ratio": 0.5,
+      "conditions": "",
+      "id": "r_f32b4fc6e83b4141ac21",
+      "edgeIds": [
+        "e_e7894466a5f83bffbd6b"
+      ],
+      "reviewed": false
+    },
+    {
+      "kind": "source",
+      "sourceClass": 6,
+      "ratio": 0.7,
+      "conditions": "",
+      "id": "r_883627236185402cbb5e",
+      "edgeIds": [
+        "e_96dea685d143072b8c22",
+        "e_e7894466a5f83bffbd6b"
+      ],
+      "reviewed": false
+    }
+  ],
+  "viewState": {},
+  "schemaVersion": "1.0",
+  "graphId": "20261113T123001467483Z_b9d15d9e3897",
+  "revision": 1,
+  "createdAt": "2026-11-13T12:30:01.467+00:00",
+  "updatedAt": "2026-11-13T12:30:01.467+00:00",
+  "contentHash": "3701fc83ca4dd0d7192984793b23cdf2a373a127ecf42a8ee3bca238e620883c"
+}

@@ -1,0 +1,9 @@
+name: garden-street
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - gdal
+  - pip
+  - pip:
+      - -r requirements.txt

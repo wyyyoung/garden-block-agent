@@ -1,0 +1,24 @@
+{
+  "name": "garden-street-prescription",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5185",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5185"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.0",
+    "3d-force-graph": "^1.81.9",
+    "lucide-vue-next": "^0.468.0",
+    "three": "^0.188.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "~5.7.3",
+    "vite": "^6.0.0",
+    "vue-tsc": "^2.2.0"
+  }
+}
