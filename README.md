@@ -23,8 +23,6 @@
 
 仓库包含街道边界和初始知识图谱。栅格、运行环境、缓存、日志及用户上传的文档未纳入仓库。
 
-请向项目维护者获取配套栅格包，按 `data/raster-manifest.json` 的路径放置文件。清单提供文件大小和 SHA-256 校验值，主要包括：
-
 | 路径 | 用途 |
 | --- | --- |
 | `data/North_Beijing.tif` | 原始土地利用 |
@@ -52,7 +50,7 @@
 | `LLM_MODEL` | 模型名称 |
 | `DJANGO_SECRET_KEY` | 部署环境自行生成的随机字符串 |
 
-作者授权在示例配置中提供高德配置。LLM 密钥未提交，`.env` 被 Git 忽略。部署时应将高德平台域名和 IP 白名单与实际环境匹配。JS API 安全密钥通过后端代理附加。
+示例配置中提供高德配置，LLM 密钥未提交。部署时应将高德平台域名和 IP 白名单与实际环境匹配。JS API 安全密钥通过后端代理附加。
 
 文字型 PDF 直接提取文本，扫描 PDF 需要自行配置 `SILICONFLOW_API_KEY`、`SILICONFLOW_BASE_URL` 和 `SILICONFLOW_OCR_MODEL`。旧 DOC 依赖 Windows Microsoft Word，其他服务器建议上传 DOCX。
 
